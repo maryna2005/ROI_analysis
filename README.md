@@ -38,7 +38,3 @@ When reviewing the generated `ROI_Final_Report.csv`:
 * **High GMROI (> 3.0):** Top-performing items. High efficiency; consider increasing stock or marketing spend.
 * **Moderate GMROI (1.0 - 2.0):** Stable items. They pay for themselves but have room for optimization.
 * **Low GMROI (< 1.0):** Underperforming items. Capital is trapped in stock with low returns. Consider liquidation or price adjustments.
-
----
-**Author:** [Your Name]
-**Course:** [Your Course Name/Instructor Name]
